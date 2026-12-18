@@ -52,7 +52,7 @@ def render(days, repos):
     stats = [('Contributions',sum(values)),('Public repos',len(repos)),('Stars',stars),('Current streak',current),('Best streak',best)]
     print(stamp, stats)
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="368" viewBox="0 0 1100 368" font-family="Segoe UI,Arial,sans-serif">',
-             f'<title>Public activity through {stamp}. {sum(values)} contributions. Current streak {current} days, best streak {best} days.</title>',
+             f'<title>Public activity through {stamp}. {sum(values)} contributions. {len(repos)} public repositories, {stars} stars. Current streak {current} {"day" if current == 1 else "days"}, best streak {best} {"day" if best == 1 else "days"}.</title>',
              '<style>@keyframes glow{50%{opacity:.4}}@media(prefers-reduced-motion:no-preference){.glow{animation:glow 3s infinite}}</style>',
              '<rect x="1" y="1" width="1098" height="366" rx="22" fill="#19191d" stroke="#3b3631"/>']
     def text(x,y,s,size,color='#fff9ec',weight=500):
@@ -73,9 +73,9 @@ def render(days, repos):
             text(x,145,day.strftime('%b'),18,'#c7bfae')
             last_label=x
         color = ['#333237','#72512a','#ac752f','#e8a342','#ffda80'][sum(value>=k for k in (1,3,6,10))]
-        parts.append(f'<rect x="{x}" y="{161+row*20}" width="16" height="16" rx="4" fill="{color}"><title>{day} · {value}</title></rect>')
+        parts.append(f'<rect x="{x}" y="{161+row*20}" width="16" height="16" rx="4" fill="{color}"><title>{day} Â· {value}</title></rect>')
     parts.append('<circle class="glow" cx="42" cy="333" r="6" fill="#ffbf57"/>')
-    text(60,340,f'Last 365 days  ·  Through {stamp}',20,'#cfc7bb')
+    text(60,340,f'Last 365 days  Â·  Through {stamp}',20,'#cfc7bb')
     text(706,340,'Less',18,'#cfc7bb')
     for i,c in enumerate(['#333237','#72512a','#ac752f','#e8a342','#ffda80']):
         parts.append(f'<rect x="{765+i*24}" y="325" width="16" height="16" rx="4" fill="{c}"/>')
