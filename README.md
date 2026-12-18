@@ -40,20 +40,28 @@ Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sendi
 
 ## Certificates and internships
 
-Select a card to open the original certificate.
+Select any certificate to open the original file.
+
+![ ](./assets/credentials/orbit.gif)
 
 <p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./assets/credentials/oracle-ai.gif" width="49%" alt="Oracle Cloud Infrastructure — AI Foundations Associate · Certification   /   Oct 2025"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/credentials/iirs-geodata.gif" width="49%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning · Merit · A+   /   Mar 2025"></a>
-  <br>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/credentials/drdo-pxe.gif" width="49%" alt="DRDO · PXE — Upper Air Sounding Monitoring &amp; Visualization · Internship   /   Jul 2026"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/credentials/astro-vedangam.gif" width="49%" alt="Astro Vedangam — Software Development · Internship   /   Jan 2026"></a>
-  <br>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/credentials/nptel-java.gif" width="49%" alt="NPTEL · IIT Kharagpur — Programming in Java · Elite   /   Apr 2025"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/credentials/nptel-dbms.gif" width="49%" alt="NPTEL · IIT Kharagpur — Data Base Management System · Certification   /   Sep 2025"></a>
-  <br>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/credentials/nptel-dsa.gif" width="49%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java · Certification   /   Oct 2024"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/credentials/pravaah.gif" width="49%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon · Participation   /   2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./certificates/oracle-ai.jpg" width="47%" alt="Oracle Cloud Infrastructure — AI Foundations Associate · Certification   /   Oct 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/credentials/iirs-geodata.png" width="51%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning · Merit · A+   /   Mar 2025"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./certificates/drdo-pxe.jpeg" width="32%" alt="DRDO · PXE — Upper Air Sounding Monitoring &amp; Visualization · Internship   /   Jul 2026"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/credentials/astro-vedangam.png" width="66%" alt="Astro Vedangam — Software Development · Internship   /   Jan 2026"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/credentials/nptel-java.png" width="49%" alt="NPTEL · IIT Kharagpur — Programming in Java · Elite   /   Apr 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/credentials/nptel-dbms.png" width="49%" alt="NPTEL · IIT Kharagpur — Data Base Management System · Certification   /   Sep 2025"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/credentials/nptel-dsa.png" width="49%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java · Certification   /   Oct 2024"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/credentials/pravaah.png" width="49%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon · Participation   /   2025"></a>
 </p>
 
 ## Toolkit
