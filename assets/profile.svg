@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 240" width="1080" height="240" role="img" aria-labelledby="title">
+  <title id="title">Sonu Ray · Full-Stack Java Developer</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#091428"/><stop offset="1" stop-color="#103451"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#559bff" stop-opacity="0"/><stop offset=".4" stop-color="#51bcff"/><stop offset="1" stop-color="#5fffe0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.5" fill="#90d6ff" opacity=".24"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="240" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="240" fill="url(#sky)"/>
+    <rect x="544" width="536" height="240" fill="url(#grid)"/>
+    <g stroke="url(#signal)" fill="none" stroke-width="2">
+      <path opacity="1.00" d="M490 150 C620 150 637 70 712 92 S802 217 880 112 S979 35 1100 92"/>
+      <path opacity="0.94" d="M490 154 C620 154 637 80 712 99 S802 212 880 115 S979 42 1100 101"/>
+      <path opacity="0.89" d="M490 158 C620 158 637 90 712 106 S802 207 880 118 S979 49 1100 110"/>
+      <path opacity="0.83" d="M490 162 C620 162 637 100 712 113 S802 202 880 121 S979 56 1100 119"/>
+      <path opacity="0.78" d="M490 166 C620 166 637 110 712 120 S802 197 880 124 S979 63 1100 128"/>
+      <path opacity="0.72" d="M490 170 C620 170 637 120 712 127 S802 192 880 127 S979 70 1100 137"/>
+      <path opacity="0.66" d="M490 174 C620 174 637 130 712 134 S802 187 880 130 S979 77 1100 146"/>
+      <path opacity="0.61" d="M490 178 C620 178 637 140 712 141 S802 182 880 133 S979 84 1100 155"/>
+      <path opacity="0.55" d="M490 182 C620 182 637 150 712 148 S802 177 880 136 S979 91 1100 164"/>
+      <path opacity="0.50" d="M490 186 C620 186 637 160 712 155 S802 172 880 139 S979 98 1100 173"/>
+      <path opacity="0.44" d="M490 190 C620 190 637 170 712 162 S802 167 880 142 S979 105 1100 182"/>
+      <path opacity="0.38" d="M490 194 C620 194 637 180 712 169 S802 162 880 145 S979 112 1100 191"/>
+      <path opacity="0.33" d="M490 198 C620 198 637 190 712 176 S802 157 880 148 S979 119 1100 200"/>
+      <path opacity="0.27" d="M490 202 C620 202 637 200 712 183 S802 152 880 151 S979 126 1100 209"/>
+    </g>
+    <circle cx="880" cy="112" r="19" fill="#60ffe1" opacity=".16"/>
+    <circle cx="880" cy="112" r="7" fill="#a1ffec"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path stroke="#61edd5" stroke-width="6" d="M58 51h62"/>
+      <text x="54" y="134" font-size="78" font-weight="700" letter-spacing="-3" fill="#f6fbff">Sonu Ray</text>
+      <text x="58" y="188" font-size="32" fill="#a5f5e7">Full-Stack Java Developer</text>
+    </g>
+  </g>
+</svg>
