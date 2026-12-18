@@ -40,6 +40,57 @@ Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sendi
 
 ## Recognition & Credentials
 
+### [OCI 2025 AI Foundations Associate ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg) · Oracle University
+
+Earned the Oracle Cloud Infrastructure AI Foundations Associate certification in October 2025.
+
+`AI Foundations` `Oracle Cloud` `Valid through 13 Oct 2027`
+
+### [Geodata Processing using Python and Machine Learning ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf) · IIRS–ISRO
+
+Completed a nine-hour course on processing geospatial data with Python and machine learning.
+
+`Python` `Machine Learning` `Grade A+` `Feb 2025`
+
+### [Internship Certificate ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg) · DRDO PXE
+
+Built a dashboard for real-time monitoring and visualization of upper-air sounding data.
+
+`Telemetry` `Data Visualization` `Jun–Jul 2026`
+
+### [Software Development Internship ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf) · Astro Vedangam
+
+Developed SmartQuery to translate plain-English questions into SQL and check queries before execution.
+
+`Python` `FastAPI` `SQL Server` `Sep 2025 – Jan 2026`
+
+### [Programming in Java ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf) · NPTEL · IIT Kharagpur
+
+Earned an Elite certificate with a silver medal in the 12-week Java course.
+
+`Java` `Elite · Silver` `77%` `Jan–Apr 2025`
+
+### [Data Base Management System ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf) · NPTEL · IIT Kharagpur
+
+Completed the eight-week database management course and its proctored exam.
+
+`DBMS` `Jul–Sep 2025`
+
+### [Data Structure and Algorithms using Java ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf) · NPTEL · IIT Kharagpur
+
+Completed a 12-week course on data structures and algorithms in Java.
+
+`Data Structures` `Algorithms` `Java` `Jul–Oct 2024`
+
+### [PRAVAAH ’25 Web Hackathon ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf) · IIT Bhubaneswar
+
+Participated in the web hackathon at IIT Bhubaneswar’s annual festival.
+
+`Web Development` `Participation` `2025`
+
+<details>
+<summary>View all eight certificate previews</summary>
+
 Select a certificate to view the original at full size.
 
 <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/README.md#recognition--credentials"><img src="./assets/gallery/all-selected.png" width="10%" alt="All 8"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/certifications.md"><img src="./assets/gallery/certifications.png" width="23%" alt="Certifications 5"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/internships.md"><img src="./assets/gallery/internships.png" width="20%" alt="Internships 2"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/competitions.md"><img src="./assets/gallery/competitions.png" width="23%" alt="Competitions 1"></a>
@@ -62,6 +113,8 @@ Select a certificate to view the original at full size.
   <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/gallery/astro-vedangam.png" width="32%" alt="Astro Vedangam — Software Development Intern, Sep 2025 – Jan 2026"></a>
   <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/gallery/pravaah.png" width="32%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon, 2025"></a>
 </p>
+
+</details>
 
 ## Toolkit
 
