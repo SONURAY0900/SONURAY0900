@@ -1,38 +1,51 @@
-![Sonu Ray — Full-Stack Java Developer](./assets/profile.svg)
+![Sonu Ray — AI Engineer · Generative AI, Agentic AI and RAG](./assets/ai-engineer.gif)
 
-I build Java applications for real-time monitoring and Python services that help people query data. At **DRDO PXE**, I brought live readings from multiple weather stations into one dashboard. At **Astro Vedangam**, I built a tool that turns plain-English questions into SQL.
+<p align="center">
+  <strong>Open to internships and 2027 full-time roles</strong> · Bhubaneswar, India<br>
+  <a href="mailto:raysonu0900@gmail.com">raysonu0900@gmail.com</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SONURAY0900?tab=repositories">All repositories</a>
+</p>
 
-**Open to internships and 2027 full-time roles** · Bhubaneswar, India<br>
-[raysonu0900@gmail.com](mailto:raysonu0900@gmail.com) · [All repositories](https://github.com/SONURAY0900?tab=repositories)
+I build AI agents that search documents, query databases and explain code. I’m especially interested in how agents choose tools and how people can check their answers, from a page citation in a scanned PDF to the SQL behind a result.
 
-## Selected projects
+## Featured AI projects
 
-| Project | What it does |
-| :--- | :--- |
-| **[PocketMoney](https://github.com/SONURAY0900/PocketMoney_Website)** | Tracks daily expenses and charts monthly spending by category. <br> `Java` `JSP` `Oracle` `Chart.js` |
-| **[Cortexa AI](https://github.com/SONURAY0900/cortexa-ai)** | Routes questions to web sources, research papers or uploaded PDFs. Answers cite the relevant pages, even for scanned documents. <br> `Python` `LangGraph` `pgvector` |
-| **[YouTube Video Suggestions](https://github.com/SONURAY0900/youtube-video-suggestion-system)** | Lets users find videos and revisit searches. An admin dashboard shows search trends. <br> `Java` `Servlets` `Oracle` `OAuth 2.0` |
-| **[AlgoMentor](https://github.com/SONURAY0900/AlgoMentor)** | Explains bugs and compares the time and space complexity of different solutions to a coding problem. <br> `Python` `FastAPI` `Groq` |
+### [Cortexa AI ↗](https://github.com/SONURAY0900/cortexa-ai) · Multi-agent research assistant
+
+A LangGraph router directs questions to uploaded PDFs, research papers, Wikipedia or the web. For scanned documents, Cortexa combines OCR with hybrid search and cites the pages it used.
+
+`Python` `LangGraph` `FastAPI` `pgvector` `RAG`
+
+### [SmartQuery ↗](https://github.com/SONURAY0900/-SmartQuery) · Natural language to SQL
+
+Ask a question in plain English. SmartQuery selects the relevant tables, generates a query and checks it for destructive operations. It can repair invalid SQL before execution and explain the results.
+
+`Python` `FastAPI` `Llama 3.1` `SQL Server`
+
+### [AlgoMentor ↗](https://github.com/SONURAY0900/AlgoMentor) · AI coding tutor
+
+Paste code or describe a problem. Specialized agents diagnose bugs, explain time and space complexity, and walk through the steps from a brute-force solution to a more efficient algorithm.
+
+`Python` `FastAPI` `Groq` `Multi-agent systems`
 
 ## Experience
 
-**Software Engineering Intern · DRDO PXE, Chandipur**<br>
-Jun – Jul 2026
+**DRDO PXE, Chandipur** · Software Engineering Intern · Jun – Jul 2026
 
-- Built a Java ground station that decodes binary weather data over TCP and UDP and displays live sensor readings, GPS positions and balloon ascent charts.
-- Combined three monitoring applications in one launcher and tested the data pipeline with real and simulated telemetry.
+Built a ground station that brings live data from multiple weather stations into one dashboard. Wrote a binary decoder for TCP and UDP telemetry and tested it with real and simulated sensor data.
 
-**Software Development Intern · Astro Vedangam**<br>
-Sep 2025 – Jan 2026
+**Astro Vedangam** · Software Development Intern · Sep 2025 – Jan 2026
 
-- Built [SmartQuery](https://github.com/SONURAY0900/-SmartQuery), a FastAPI service that generates SQL Server queries and explains the results.
-- Reduced prompt size by selecting only relevant tables and columns. Added checks to block destructive statements and repair invalid queries before execution.
+Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sending the model only the tables and columns relevant to each question.
 
-## Technical skills
+## Toolkit
 
-- **Backend** · Java, Spring Boot, Servlets, JDBC, Python, FastAPI
-- **Data and AI** · PostgreSQL, Oracle, SQL Server, LangGraph, retrieval-augmented generation (RAG)
-- **Frontend** · JavaScript, React, JSP, HTML, CSS
+| Area | Technologies |
+| --- | --- |
+| AI engineering | LangGraph, LangChain, Groq, retrieval-augmented generation, OCR |
+| Backend | Python, FastAPI, Java, Spring Boot, REST APIs |
+| Data | PostgreSQL, pgvector, Supabase, SQL Server, Oracle |
+| Development | Git, Docker, React, JavaScript |
 
 ## Education
 
