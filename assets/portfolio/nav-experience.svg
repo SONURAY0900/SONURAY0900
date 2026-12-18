@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="191" height="57" viewBox="0 0 191 57"><title>Experience</title><defs>
+<linearGradient id="base" x2="1" y2=".2"><stop stop-color="#150e11"/><stop offset=".55" stop-color="#0b0b0e"/><stop offset="1" stop-color="#100d11"/></linearGradient>
+<linearGradient id="glow"><stop stop-color="#6a1b23"/><stop offset=".6" stop-color="#fc4e50"/><stop offset="1" stop-color="#ffa19b"/></linearGradient>
+</defs>
+<style>
+@keyframes beat{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(114px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.beat{animation:beat 3s ease-in-out infinite}.flow{animation:dash 6s linear infinite}
+.lift{animation:lift 4s ease-in-out infinite}.scan{animation:scan 6s ease-in-out infinite}
+.cursor{animation:blink 1.25s steps(1) infinite}}
+</style><rect x="1" y="1" width="189" height="55" rx="14" fill="#100e12" stroke="#39252a"/><circle cx="18" cy="28" r="4" fill="#ef4949"/><g text-anchor="middle"><text x="103" y="36" font-family="Segoe UI, sans-serif" font-size="23" font-weight="600" fill="#f7f3f1">Experience</text></g></svg>

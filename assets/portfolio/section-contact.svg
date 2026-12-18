@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="122" viewBox="0 0 1100 122"><title>Let’s connect</title><defs>
+<linearGradient id="base" x2="1" y2=".2"><stop stop-color="#150e11"/><stop offset=".55" stop-color="#0b0b0e"/><stop offset="1" stop-color="#100d11"/></linearGradient>
+<linearGradient id="glow"><stop stop-color="#6a1b23"/><stop offset=".6" stop-color="#fc4e50"/><stop offset="1" stop-color="#ffa19b"/></linearGradient>
+</defs>
+<style>
+@keyframes beat{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(114px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.beat{animation:beat 3s ease-in-out infinite}.flow{animation:dash 6s linear infinite}
+.lift{animation:lift 4s ease-in-out infinite}.scan{animation:scan 6s ease-in-out infinite}
+.cursor{animation:blink 1.25s steps(1) infinite}}
+</style><rect x="1" y="1" width="1098" height="120" rx="22" fill="url(#base)" stroke="#352129"/><text x="35" y="40" font-family="Consolas, sans-serif" font-size="20" font-weight="600" fill="#ff6465">06   /   CONTACT</text><text x="32" y="96" font-family="Segoe UI, sans-serif" font-size="47" font-weight="700" fill="#f7f3f1">Let’s connect</text><path d="M764 69h66l26 -26 43 43 26 -26h130" stroke="#58242a" stroke-width="2" fill="none"/><path d="M764 69h66l26 -26 43 43 26 -26h130" class="flow" stroke="#ff6465" stroke-width="3" fill="none" stroke-dasharray="16 104" stroke-linecap="round"/><g class="beat" style="animation-delay:-0s"><circle cx="1057" cy="60" r="16" fill="#632329"/><circle cx="1057" cy="60" r="8" fill="#ef4949"/></g></svg>

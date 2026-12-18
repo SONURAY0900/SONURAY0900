@@ -1,6 +1,8 @@
 <p align="center">
-  <a href="#experience">Experience</a> &nbsp; · &nbsp; <a href="#featured-ai-projects">Projects</a> &nbsp; · &nbsp; <a href="#skills">Skills</a> &nbsp; · &nbsp; <a href="#recognition--credentials">Credentials</a> &nbsp; · &nbsp; <a href="#contact">Contact</a>
+<a href="#about"><img src="./assets/portfolio/nav-about.svg" width="15.8%" alt="About"></a> <a href="#experience"><img src="./assets/portfolio/nav-experience.svg" width="15.8%" alt="Experience"></a> <a href="#featured-ai-projects"><img src="./assets/portfolio/nav-featured-ai-projects.svg" width="15.8%" alt="Projects"></a> <a href="#skills"><img src="./assets/portfolio/nav-skills.svg" width="15.8%" alt="Skills"></a> <a href="#recognition--credentials"><img src="./assets/portfolio/nav-recognition--credentials.svg" width="15.8%" alt="Credentials"></a> <a href="#contact"><img src="./assets/portfolio/nav-contact.svg" width="15.8%" alt="Contact"></a>
 </p>
+
+<a name="about"></a>
 
 [![Sonu Ray — AI Engineer and AI Agent Developer in Bhubaneswar, India](./assets/portfolio/intro.svg)](https://sonu-ray-portfolio.onrender.com/)
 
@@ -8,134 +10,95 @@
 <a href="#featured-ai-projects"><img width="18%" src="./assets/portfolio/projects.svg" alt="View projects →"></a> <a href="https://sonu-ray-portfolio.onrender.com/"><img width="18%" src="./assets/portfolio/portfolio.svg" alt="Portfolio ↗"></a> <a href="https://csxnfjkmtcjmrznhhnrv.supabase.co/storage/v1/object/public/portfolio/resume/Sonu_Ray_Resume-79d263.pdf"><img width="18%" src="./assets/portfolio/resume.svg" alt="Résumé ↗"></a> <a href="https://www.linkedin.com/in/sonuray-dev/"><img width="18%" src="./assets/portfolio/linkedin.svg" alt="LinkedIn ↗"></a> <a href="mailto:raysonu0900@gmail.com"><img width="18%" src="./assets/portfolio/email.svg" alt="Email me"></a>
 </p>
 
-I build tools that help people check the answers they get from AI. **Cortexa AI** points readers to the source page in a PDF. **SmartQuery** checks generated SQL before it runs.
+<a name="experience"></a>
 
-## Experience
+<p align="center">
+<img src="./assets/portfolio/section-experience.svg" width="100%" alt="Professional Journey">
+</p>
 
-**DRDO PXE, Chandipur** · Software Engineering Intern · Jun – Jul 2026
+<p align="center">
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/job-0.svg" width="100%" alt="DRDO PXE, Chandipur · Software Engineering Intern · Jun – Jul 2026. I built a ground station for live weather data from multiple stations. It decodes TCP and UDP packets and plots readings as balloons ascend. View certificate."></a>
+</p>
 
-Built a ground station that brings live data from multiple weather stations into one dashboard. Wrote a binary decoder for TCP and UDP telemetry and tested it with real and simulated sensor data.
+<p align="center">
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/job-1.svg" width="100%" alt="Astro Vedangam · Software Development Intern · Sep 2025 – Jan 2026. I built and deployed SmartQuery, a service that turns questions into SQL. It sends the model only the tables and columns needed for each question. View certificate."></a>
+</p>
 
-**Astro Vedangam** · Software Development Intern · Sep 2025 – Jan 2026
+<a name="featured-ai-projects"></a>
 
-Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sending the model only the tables and columns relevant to each question.
+<p align="center">
+<img src="./assets/portfolio/section-featured-ai-projects.svg" width="100%" alt="Selected Work">
+</p>
 
-## Featured AI projects
+<p align="center">
+<a href="https://github.com/SONURAY0900/cortexa-ai"><img src="./assets/portfolio/work-0.svg" width="100%" alt="Cortexa AI · Multi-agent research assistant. Routes questions to papers, websites or uploaded PDFs. Answers cite source pages, even in scanned documents. LangGraph, FastAPI, pgvector, OCR"></a>
+</p>
 
-### [Cortexa AI ↗](https://github.com/SONURAY0900/cortexa-ai) · Multi-agent research assistant
+<p align="center">
+<a href="https://github.com/SONURAY0900/-SmartQuery"><img src="./assets/portfolio/work-1.svg" width="100%" alt="SmartQuery · Natural language to SQL. Selects a schema, generates SQL and checks for unsafe operations. It can repair queries before running them. Python, FastAPI, Llama 3.1, SQL Server"></a>
+</p>
 
-A LangGraph router directs questions to uploaded PDFs, research papers, Wikipedia or the web. For scanned documents, Cortexa combines OCR with hybrid search and cites the pages it used.
+<p align="center">
+<a href="https://github.com/SONURAY0900/AlgoMentor"><img src="./assets/portfolio/work-2.svg" width="100%" alt="AlgoMentor · AI coding tutor. Finds bugs and explains how an algorithm works. Compares the time and memory costs of alternatives. Python, Groq, FastAPI, AI agents"></a>
+</p>
 
-`Python` `LangGraph` `FastAPI` `pgvector` `RAG`
+<a name="skills"></a>
 
-### [SmartQuery ↗](https://github.com/SONURAY0900/-SmartQuery) · Natural language to SQL
+<p align="center">
+<img src="./assets/portfolio/section-skills.svg" width="100%" alt="Technical Arsenal">
+</p>
 
-Ask a question in plain English. SmartQuery selects the relevant tables, generates a query and checks it for destructive operations. It can repair invalid SQL before execution and explain the results.
+<p align="center">
+<img src="./assets/portfolio/stack.svg" width="100%" alt="agents — LangGraph, LangChain, RAG, Groq, OCR · backend — Python, FastAPI, Java, Spring Boot, REST · data — PostgreSQL, pgvector, Supabase, SQL Server, Oracle · frontend — React, JavaScript, HTML, CSS · tools — Git, Docker, Apache Tomcat, Render">
+</p>
 
-`Python` `FastAPI` `Llama 3.1` `SQL Server`
+<a name="education"></a>
 
-### [AlgoMentor ↗](https://github.com/SONURAY0900/AlgoMentor) · AI coding tutor
+<p align="center">
+<img src="./assets/portfolio/section-education.svg" width="100%" alt="Academic Foundation">
+</p>
 
-Paste code or describe a problem. Specialized agents diagnose bugs, explain time and space complexity, and walk through the steps from a brute-force solution to a more efficient algorithm.
+<p align="center">
+<a href="https://github.com/SONURAY0900/Constituion-Game"><img src="./assets/portfolio/education.svg" width="100%" alt="B.Tech CSE, Trident Academy of Technology, BPUT, 2023–2027, CGPA 8.39. View the Smart India Hackathon game."></a>
+</p>
 
-`Python` `FastAPI` `Groq` `Multi-agent systems`
+<a name="recognition--credentials"></a>
 
-## Skills
+<p align="center">
+<img src="./assets/portfolio/section-recognition--credentials.svg" width="100%" alt="Recognition &amp; Credentials">
+</p>
 
-| Area | Technologies |
-| --- | --- |
-| AI engineering | LangGraph, LangChain, Groq, retrieval-augmented generation, OCR |
-| Backend | Python, FastAPI, Java, Spring Boot, REST APIs |
-| Data | PostgreSQL, pgvector, Supabase, SQL Server, Oracle |
-| Development | Git, Docker, React, JavaScript |
-
-## Education
-
-**B.Tech in Computer Science and Engineering** · 2023 – 2027<br>
-Trident Academy of Technology, BPUT · CGPA **8.39**
-
-**Smart India Hackathon 2024** · Built a [game prototype](https://github.com/SONURAY0900/Constituion-Game) to help citizens learn about the Indian Constitution.
-
-## Recognition & Credentials
-
-### [OCI 2025 AI Foundations Associate ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg) · Oracle University
-
-Earned the Oracle Cloud Infrastructure AI Foundations Associate certification in October 2025.
-
-`AI Foundations` `Oracle Cloud` `Valid through 13 Oct 2027`
-
-### [Geodata Processing using Python and Machine Learning ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf) · IIRS–ISRO
-
-Completed a nine-hour course on processing geospatial data with Python and machine learning.
-
-`Python` `Machine Learning` `Grade A+` `Feb 2025`
-
-### [Internship Certificate ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg) · DRDO PXE
-
-Built a dashboard for real-time monitoring and visualization of upper-air sounding data.
-
-`Telemetry` `Data Visualization` `Jun–Jul 2026`
-
-### [Software Development Internship ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf) · Astro Vedangam
-
-Developed SmartQuery to translate plain-English questions into SQL and check queries before execution.
-
-`Python` `FastAPI` `SQL Server` `Sep 2025 – Jan 2026`
-
-### [Programming in Java ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf) · NPTEL · IIT Kharagpur
-
-Earned an Elite certificate with a silver medal in the 12-week Java course.
-
-`Java` `Elite · Silver` `77%` `Jan–Apr 2025`
-
-### [Data Base Management System ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf) · NPTEL · IIT Kharagpur
-
-Completed the eight-week database management course and its proctored exam.
-
-`DBMS` `Jul–Sep 2025`
-
-### [Data Structure and Algorithms using Java ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf) · NPTEL · IIT Kharagpur
-
-Completed a 12-week course on data structures and algorithms in Java.
-
-`Data Structures` `Algorithms` `Java` `Jul–Oct 2024`
-
-### [PRAVAAH ’25 Web Hackathon ↗](https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf) · IIT Bhubaneswar
-
-Participated in the web hackathon at IIT Bhubaneswar’s annual festival.
-
-`Web Development` `Participation` `2025`
-
-<details>
-<summary>View all eight certificate previews</summary>
-
-Select a certificate to view the original at full size.
-
+<p align="center">
 <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/README.md#recognition--credentials"><img src="./assets/gallery/all-selected.png" width="10%" alt="All 8"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/certifications.md"><img src="./assets/gallery/certifications.png" width="23%" alt="Certifications 5"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/internships.md"><img src="./assets/gallery/internships.png" width="20%" alt="Internships 2"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/competitions.md"><img src="./assets/gallery/competitions.png" width="23%" alt="Competitions 1"></a>
-
-![](./assets/credentials/orbit.gif)
-
-<p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./assets/gallery/oracle-ai.png" width="32%" alt="Oracle University — Oracle Cloud Infrastructure 2025 AI Foundations Associate, Oct 2025"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/gallery/nptel-java.png" width="32%" alt="NPTEL · IIT Kharagpur — Programming in Java, Jan–Apr 2025"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/gallery/nptel-dbms.png" width="32%" alt="NPTEL · IIT Kharagpur — Data Base Management System, Jul–Sep 2025"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/gallery/nptel-dsa.png" width="32%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java, Jul–Oct 2024"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/gallery/iirs-geodata.png" width="32%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning, Feb 2025"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/gallery/drdo-pxe.png" width="32%" alt="DRDO · PXE — Upper Air Sounding Monitoring and Visualization Dashboard, Jun–Jul 2026"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./assets/portfolio/cert-oracle-ai.svg" width="32%" alt="Oracle University — Oracle Cloud Infrastructure 2025 AI Foundations Associate, Oct 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/portfolio/cert-nptel-java.svg" width="32%" alt="NPTEL · IIT Kharagpur — Programming in Java, Jan–Apr 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/portfolio/cert-nptel-dbms.svg" width="32%" alt="NPTEL · IIT Kharagpur — Data Base Management System, Jul–Sep 2025"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/gallery/astro-vedangam.png" width="32%" alt="Astro Vedangam — Software Development Intern, Sep 2025 – Jan 2026"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/gallery/pravaah.png" width="32%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon, 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/portfolio/cert-nptel-dsa.svg" width="32%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java, Jul–Oct 2024"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/portfolio/cert-iirs-geodata.svg" width="32%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning, Feb 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/cert-drdo-pxe.svg" width="32%" alt="DRDO · PXE — Upper Air Sounding Monitoring and Visualization Dashboard, Jun–Jul 2026"></a>
 </p>
 
-</details>
+<p align="center">
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/cert-astro-vedangam.svg" width="32%" alt="Astro Vedangam — Software Development Intern, Sep 2025 – Jan 2026"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/portfolio/cert-pravaah.svg" width="32%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon, 2025"></a>
+</p>
 
-## Contact
+<a name="contact"></a>
 
-I’m based in **Bhubaneswar, India** and open to internships and full-time roles starting in 2027.
+<p align="center">
+<img src="./assets/portfolio/section-contact.svg" width="100%" alt="Let’s connect">
+</p>
 
-[Email me](mailto:raysonu0900@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sonuray-dev/) · [Portfolio](https://sonu-ray-portfolio.onrender.com/) · [All repositories](https://github.com/SONURAY0900?tab=repositories)
+<p align="center">
+<a href="mailto:raysonu0900@gmail.com"><img src="./assets/portfolio/contact.svg" width="100%" alt="Open to internships and full-time roles in 2027 · raysonu0900@gmail.com · Bhubaneswar, India"></a>
+</p>
+
+<p align="center">
+<a href="https://sonu-ray-portfolio.onrender.com/"><img width="18%" src="./assets/portfolio/portfolio.svg" alt="Portfolio ↗"></a> <a href="https://csxnfjkmtcjmrznhhnrv.supabase.co/storage/v1/object/public/portfolio/resume/Sonu_Ray_Resume-79d263.pdf"><img width="18%" src="./assets/portfolio/resume.svg" alt="Résumé ↗"></a> <a href="https://www.linkedin.com/in/sonuray-dev/"><img width="18%" src="./assets/portfolio/linkedin.svg" alt="LinkedIn ↗"></a> <a href="https://github.com/SONURAY0900?tab=repositories"><img src="./assets/portfolio/all-repos.svg" width="18%" alt="All repositories"></a>
+</p>
