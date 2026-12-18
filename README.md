@@ -1,12 +1,24 @@
-![Sonu Ray — AI Engineer · Generative AI, Agentic AI and RAG](./assets/ai-engineer.gif)
-
 <p align="center">
-  <strong>Open to internships and 2027 full-time roles</strong> · Bhubaneswar, India<br>
-  <a href="mailto:raysonu0900@gmail.com">raysonu0900@gmail.com</a> &nbsp; · &nbsp;
-  <a href="https://github.com/SONURAY0900?tab=repositories">All repositories</a>
+  <a href="#experience">Experience</a> &nbsp; · &nbsp; <a href="#featured-ai-projects">Projects</a> &nbsp; · &nbsp; <a href="#skills">Skills</a> &nbsp; · &nbsp; <a href="#recognition--credentials">Credentials</a> &nbsp; · &nbsp; <a href="#contact">Contact</a>
 </p>
 
-I build AI agents that search documents, query databases and explain code. I’m especially interested in how agents choose tools and how people can check their answers, from a page citation in a scanned PDF to the SQL behind a result.
+[![Sonu Ray — AI Engineer and AI Agent Developer in Bhubaneswar, India](./assets/portfolio/intro.svg)](https://sonu-ray-portfolio.onrender.com/)
+
+<p align="center">
+<a href="#featured-ai-projects"><img width="18%" src="./assets/portfolio/projects.svg" alt="View projects →"></a> <a href="https://sonu-ray-portfolio.onrender.com/"><img width="18%" src="./assets/portfolio/portfolio.svg" alt="Portfolio ↗"></a> <a href="https://csxnfjkmtcjmrznhhnrv.supabase.co/storage/v1/object/public/portfolio/resume/Sonu_Ray_Resume-79d263.pdf"><img width="18%" src="./assets/portfolio/resume.svg" alt="Résumé ↗"></a> <a href="https://www.linkedin.com/in/sonuray-dev/"><img width="18%" src="./assets/portfolio/linkedin.svg" alt="LinkedIn ↗"></a> <a href="mailto:raysonu0900@gmail.com"><img width="18%" src="./assets/portfolio/email.svg" alt="Email me"></a>
+</p>
+
+I build tools that help people check the answers they get from AI. **Cortexa AI** points readers to the source page in a PDF. **SmartQuery** checks generated SQL before it runs.
+
+## Experience
+
+**DRDO PXE, Chandipur** · Software Engineering Intern · Jun – Jul 2026
+
+Built a ground station that brings live data from multiple weather stations into one dashboard. Wrote a binary decoder for TCP and UDP telemetry and tested it with real and simulated sensor data.
+
+**Astro Vedangam** · Software Development Intern · Sep 2025 – Jan 2026
+
+Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sending the model only the tables and columns relevant to each question.
 
 ## Featured AI projects
 
@@ -28,15 +40,21 @@ Paste code or describe a problem. Specialized agents diagnose bugs, explain time
 
 `Python` `FastAPI` `Groq` `Multi-agent systems`
 
-## Experience
+## Skills
 
-**DRDO PXE, Chandipur** · Software Engineering Intern · Jun – Jul 2026
+| Area | Technologies |
+| --- | --- |
+| AI engineering | LangGraph, LangChain, Groq, retrieval-augmented generation, OCR |
+| Backend | Python, FastAPI, Java, Spring Boot, REST APIs |
+| Data | PostgreSQL, pgvector, Supabase, SQL Server, Oracle |
+| Development | Git, Docker, React, JavaScript |
 
-Built a ground station that brings live data from multiple weather stations into one dashboard. Wrote a binary decoder for TCP and UDP telemetry and tested it with real and simulated sensor data.
+## Education
 
-**Astro Vedangam** · Software Development Intern · Sep 2025 – Jan 2026
+**B.Tech in Computer Science and Engineering** · 2023 – 2027<br>
+Trident Academy of Technology, BPUT · CGPA **8.39**
 
-Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sending the model only the tables and columns relevant to each question.
+**Smart India Hackathon 2024** · Built a [game prototype](https://github.com/SONURAY0900/Constituion-Game) to help citizens learn about the Indian Constitution.
 
 ## Recognition & Credentials
 
@@ -116,18 +134,8 @@ Select a certificate to view the original at full size.
 
 </details>
 
-## Toolkit
+## Contact
 
-| Area | Technologies |
-| --- | --- |
-| AI engineering | LangGraph, LangChain, Groq, retrieval-augmented generation, OCR |
-| Backend | Python, FastAPI, Java, Spring Boot, REST APIs |
-| Data | PostgreSQL, pgvector, Supabase, SQL Server, Oracle |
-| Development | Git, Docker, React, JavaScript |
+I’m based in **Bhubaneswar, India** and open to internships and full-time roles starting in 2027.
 
-## Education
-
-**B.Tech in Computer Science and Engineering** · 2023 – 2027<br>
-Trident Academy of Technology, BPUT · CGPA **8.39**
-
-**Smart India Hackathon 2024** · Built a [game prototype](https://github.com/SONURAY0900/Constituion-Game) to help citizens learn about the Indian Constitution.
+[Email me](mailto:raysonu0900@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sonuray-dev/) · [Portfolio](https://sonu-ray-portfolio.onrender.com/) · [All repositories](https://github.com/SONURAY0900?tab=repositories)
