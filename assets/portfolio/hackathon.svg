@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="53" viewBox="0 0 1100 53"><title>Smart India Hackathon 2024 · View the Indian Constitution game</title><defs>
+<linearGradient id="base" x2="1" y2=".2"><stop stop-color="#19191d"/><stop offset=".55" stop-color="#151518"/><stop offset="1" stop-color="#19191d"/></linearGradient>
+<linearGradient id="glow"><stop stop-color="#594833"/><stop offset=".6" stop-color="#ffbf57"/><stop offset="1" stop-color="#ffe4a4"/></linearGradient>
+</defs>
+<style>
+@keyframes beat{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(114px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.beat{animation:beat 3s ease-in-out infinite}.flow{animation:dash 6s linear infinite}
+.lift{animation:lift 4s ease-in-out infinite}.scan{animation:scan 6s ease-in-out infinite}
+.cursor{animation:blink 1.25s steps(1) infinite}}
+</style><rect x="51" y="2" width="1047" height="49" rx="13" fill="#19191d" stroke="#403832"/><text x="81" y="35" font-family="Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#ffbf57">Smart India Hackathon 2024</text><text x="416" y="35" font-family="Segoe UI, sans-serif" font-size="22" font-weight="400" fill="#d5ccc1">Indian Constitution game</text><g class="lift" style="animation-delay:-0s"><path d="M1044 38l19 -19m-18 0h18v18" stroke="#ffbf57" stroke-width="3" fill="none"/></g></svg>
