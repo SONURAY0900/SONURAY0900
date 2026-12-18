@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '23 2 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/activity.yml', '.github/activity.py']
+concurrency: public-profile-refresh
 permissions:
   contents: write
 jobs:
