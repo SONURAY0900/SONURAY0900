@@ -27,54 +27,39 @@
 </p>
 
 <p align="center"><a name="skills"></a>
-<img src="./assets/portfolio/section-skills.svg" width="97%" alt="Skills &amp; tools">
-</p>
-
-<p align="center">
+<img src="./assets/portfolio/section-skills.svg" width="97%" alt="Skills &amp; tools"><br>
 <img src="./assets/portfolio/stack.svg" width="97%" alt="Python · LangGraph · LangChain · FastAPI · Java · Spring · PostgreSQL · Supabase · MySQL · Tomcat · Docker · Render · React · JavaScript · HTML5 · CSS3 · Git · GitHub">
 </p>
 
 <p align="center"><a name="education"></a>
-<img src="./assets/portfolio/section-education.svg" width="97%" alt="Education">
-</p>
-
-<p align="center">
+<img src="./assets/portfolio/section-education.svg" width="97%" alt="Education"><br>
 <a href="https://github.com/SONURAY0900/Constituion-Game"><img src="./assets/portfolio/education.svg" width="97%" alt="B.Tech CSE, Trident Academy of Technology, BPUT, 2023–2027, CGPA 8.39. View the Smart India Hackathon game."></a>
 </p>
 
 <p align="center"><a name="recognition--credentials"></a>
-<img src="./assets/portfolio/section-recognition--credentials.svg" width="97%" alt="Certificates &amp; internships">
-</p>
-
-<p align="center">
+<img src="./assets/portfolio/section-recognition--credentials.svg" width="97%" alt="Certificates &amp; internships"><br>
 <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/README.md#recognition--credentials"><img src="./assets/portfolio/filter-all-selected.svg" width="10%" alt="All 7"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/certifications.md"><img src="./assets/portfolio/filter-certifications.svg" width="23%" alt="Certifications 5"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/internships.md"><img src="./assets/portfolio/filter-internships.svg" width="20%" alt="Internships 2"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./assets/portfolio/cert-oracle-ai.svg" width="24%" alt="Oracle University — Oracle Cloud Infrastructure 2025 AI Foundations Associate, Oct 2025"></a>
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/portfolio/cert-nptel-java.svg" width="24%" alt="NPTEL · IIT Kharagpur — Programming in Java, Jan–Apr 2025"></a>
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/portfolio/cert-nptel-dbms.svg" width="24%" alt="NPTEL · IIT Kharagpur — Data Base Management System, Jul–Sep 2025"></a>
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/portfolio/cert-nptel-dsa.svg" width="24%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java, Jul–Oct 2024"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./assets/portfolio/cert-oracle-ai.svg" width="22%" alt="Oracle University — Oracle Cloud Infrastructure 2025 AI Foundations Associate, Oct 2025"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/portfolio/cert-nptel-java.svg" width="22%" alt="NPTEL · IIT Kharagpur — Programming in Java, Jan–Apr 2025"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/portfolio/cert-nptel-dbms.svg" width="22%" alt="NPTEL · IIT Kharagpur — Data Base Management System, Jul–Sep 2025"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/portfolio/cert-nptel-dsa.svg" width="22%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java, Jul–Oct 2024"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/portfolio/cert-iirs-geodata.svg" width="24%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning, Feb 2025"></a>
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/cert-drdo-pxe.svg" width="24%" alt="DRDO · PXE — Upper Air Sounding Monitoring and Visualization Dashboard, Jun–Jul 2026"></a>
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/cert-astro-vedangam.svg" width="24%" alt="Astro Vedangam — Software Development Intern, Sep 2025 – Jan 2026"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/portfolio/cert-iirs-geodata.svg" width="22%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning, Feb 2025"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/cert-drdo-pxe.svg" width="22%" alt="DRDO · PXE — Upper Air Sounding Monitoring and Visualization Dashboard, Jun–Jul 2026"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/cert-astro-vedangam.svg" width="22%" alt="Astro Vedangam — Software Development Intern, Sep 2025 – Jan 2026"></a>
 </p>
 
 <p align="center"><a name="contact"></a>
-<img src="./assets/portfolio/section-contact.svg" width="97%" alt="Get in touch">
-</p>
-
-<p align="center">
+<img src="./assets/portfolio/section-contact.svg" width="97%" alt="Get in touch"><br>
 <a href="mailto:raysonu0900@gmail.com"><img src="./assets/portfolio/contact.svg" width="97%" alt="Open to internships and full-time roles in 2027 · raysonu0900@gmail.com · Bhubaneswar, India"></a>
 </p>
 
 <p align="center"><a name="activity"></a>
-<img src="./assets/portfolio/section-activity.svg" width="97%" alt="GitHub activity">
-</p>
-
-<p align="center">
-<a href="https://github.com/SONURAY0900?tab=repositories"><img src="./assets/portfolio/activity.svg" width="100%" alt="GitHub activity · most used languages by bytes in public non-fork repositories, stars, contributions and streaks"></a>
+<img src="./assets/portfolio/section-activity.svg" width="97%" alt="GitHub activity"><br>
+<a href="https://github.com/SONURAY0900?tab=repositories"><img src="./assets/portfolio/activity.svg" width="94%" alt="GitHub activity · most used languages by bytes in public non-fork repositories, stars, contributions and streaks"></a>
 </p>
