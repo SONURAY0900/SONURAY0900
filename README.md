@@ -1,5 +1,5 @@
 <p align="center">
-<a href="#about"><img src="./assets/portfolio/nav-about.svg" width="15.8%" alt="About"></a> <a href="#featured-ai-projects"><img src="./assets/portfolio/nav-featured-ai-projects.svg" width="15.8%" alt="Projects"></a> <a href="#experience"><img src="./assets/portfolio/nav-experience.svg" width="15.8%" alt="Experience"></a> <a href="#skills"><img src="./assets/portfolio/nav-skills.svg" width="15.8%" alt="Skills"></a> <a href="#recognition--credentials"><img src="./assets/portfolio/nav-recognition--credentials.svg" width="15.8%" alt="Credentials"></a> <a href="#contact"><img src="./assets/portfolio/nav-contact.svg" width="15.8%" alt="Contact"></a>
+<a href="#featured-ai-projects"><img src="./assets/portfolio/nav-featured-ai-projects.svg" width="15.8%" alt="Projects"></a> <a href="#experience"><img src="./assets/portfolio/nav-experience.svg" width="15.8%" alt="Experience"></a> <a href="#skills"><img src="./assets/portfolio/nav-skills.svg" width="15.8%" alt="Skills"></a> <a href="#activity"><img src="./assets/portfolio/nav-activity.svg" width="15.8%" alt="Activity"></a> <a href="#recognition--credentials"><img src="./assets/portfolio/nav-recognition--credentials.svg" width="15.8%" alt="Credentials"></a> <a href="#contact"><img src="./assets/portfolio/nav-contact.svg" width="15.8%" alt="Contact"></a>
 </p>
 
 <a name="about"></a>
@@ -49,7 +49,17 @@
 </p>
 
 <p align="center">
-<img src="./assets/portfolio/stack.svg" width="100%" alt="AI &amp; retrieval LangGraph · LangChain · Groq RAG · OCR · Backend Python · FastAPI · Java Spring Boot · REST APIs · Databases PostgreSQL · pgvector · Supabase SQL Server · Oracle · Frontend &amp; delivery React · JavaScript · HTML · CSS Git · Docker · Tomcat · Render">
+<img src="./assets/portfolio/stack.svg" width="100%" alt="Python · LangGraph · LangChain · FastAPI · Java · Spring · PostgreSQL · Supabase · MySQL · Tomcat · Docker · Render · React · JavaScript · HTML5 · CSS3 · Git · GitHub">
+</p>
+
+<a name="activity"></a>
+
+<p align="center">
+<img src="./assets/portfolio/section-activity.svg" width="100%" alt="GitHub activity">
+</p>
+
+<p align="center">
+<a href="https://github.com/SONURAY0900?tab=repositories"><img src="./assets/portfolio/activity.svg" width="100%" alt="GitHub activity · public repositories, stars, contributions, current and best streaks over the past 365 days"></a>
 </p>
 
 <a name="education"></a>
