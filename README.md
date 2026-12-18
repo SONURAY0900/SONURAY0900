@@ -38,6 +38,24 @@ Built a ground station that brings live data from multiple weather stations into
 
 Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sending the model only the tables and columns relevant to each question.
 
+## Certificates and internships
+
+Select a card to open the original certificate.
+
+<p align="center">
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./assets/credentials/oracle-ai.gif" width="49%" alt="Oracle Cloud Infrastructure — AI Foundations Associate · Certification   /   Oct 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/credentials/iirs-geodata.gif" width="49%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning · Merit · A+   /   Mar 2025"></a>
+  <br>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/credentials/drdo-pxe.gif" width="49%" alt="DRDO · PXE — Upper Air Sounding Monitoring &amp; Visualization · Internship   /   Jul 2026"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/credentials/astro-vedangam.gif" width="49%" alt="Astro Vedangam — Software Development · Internship   /   Jan 2026"></a>
+  <br>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/credentials/nptel-java.gif" width="49%" alt="NPTEL · IIT Kharagpur — Programming in Java · Elite   /   Apr 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/credentials/nptel-dbms.gif" width="49%" alt="NPTEL · IIT Kharagpur — Data Base Management System · Certification   /   Sep 2025"></a>
+  <br>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/credentials/nptel-dsa.gif" width="49%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java · Certification   /   Oct 2024"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/credentials/pravaah.gif" width="49%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon · Participation   /   2025"></a>
+</p>
+
 ## Toolkit
 
 | Area | Technologies |
@@ -52,11 +70,4 @@ Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sendi
 **B.Tech in Computer Science and Engineering** · 2023 – 2027<br>
 Trident Academy of Technology, BPUT · CGPA **8.39**
 
-<details>
-<summary><strong>Certifications and hackathons</strong></summary>
-
-- **NPTEL Elite** · Programming in Java (2025) and Data Structures & Algorithms Using Java (2024)
-- **IIRS–ISRO** · Geo-data Sharing & Cyber Security (2024), grade A+
-- **Smart India Hackathon 2024** · Built a [game prototype](https://github.com/SONURAY0900/Constituion-Game) to help citizens learn about the Indian Constitution.
-
-</details>
+**Smart India Hackathon 2024** · Built a [game prototype](https://github.com/SONURAY0900/Constituion-Game) to help citizens learn about the Indian Constitution.
