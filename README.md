@@ -38,30 +38,29 @@ Built a ground station that brings live data from multiple weather stations into
 
 Built and deployed SmartQuery as a FastAPI service. Reduced prompt size by sending the model only the tables and columns relevant to each question.
 
-## Certificates and internships
+## Recognition & Credentials
 
-Select any certificate to open the original file.
+Select a certificate to view the original at full size.
 
-![ ](./assets/credentials/orbit.gif)
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/README.md#recognition--credentials"><img src="./assets/gallery/all-selected.png" width="10%" alt="All 8"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/certifications.md"><img src="./assets/gallery/certifications.png" width="23%" alt="Certifications 5"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/internships.md"><img src="./assets/gallery/internships.png" width="20%" alt="Internships 2"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/competitions.md"><img src="./assets/gallery/competitions.png" width="23%" alt="Competitions 1"></a>
+
+![](./assets/credentials/orbit.gif)
 
 <p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./certificates/oracle-ai.jpg" width="47%" alt="Oracle Cloud Infrastructure — AI Foundations Associate · Certification   /   Oct 2025"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/credentials/iirs-geodata.png" width="51%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning · Merit · A+   /   Mar 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/oracle-ai.jpg"><img src="./assets/gallery/oracle-ai.png" width="32%" alt="Oracle University — Oracle Cloud Infrastructure 2025 AI Foundations Associate, Oct 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/gallery/nptel-java.png" width="32%" alt="NPTEL · IIT Kharagpur — Programming in Java, Jan–Apr 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/gallery/nptel-dbms.png" width="32%" alt="NPTEL · IIT Kharagpur — Data Base Management System, Jul–Sep 2025"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./certificates/drdo-pxe.jpeg" width="32%" alt="DRDO · PXE — Upper Air Sounding Monitoring &amp; Visualization · Internship   /   Jul 2026"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/credentials/astro-vedangam.png" width="66%" alt="Astro Vedangam — Software Development · Internship   /   Jan 2026"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/gallery/nptel-dsa.png" width="32%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java, Jul–Oct 2024"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/iirs-geodata.pdf"><img src="./assets/gallery/iirs-geodata.png" width="32%" alt="IIRS–ISRO — Geodata Processing using Python and Machine Learning, Feb 2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/gallery/drdo-pxe.png" width="32%" alt="DRDO · PXE — Upper Air Sounding Monitoring and Visualization Dashboard, Jun–Jul 2026"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-java.pdf"><img src="./assets/credentials/nptel-java.png" width="49%" alt="NPTEL · IIT Kharagpur — Programming in Java · Elite   /   Apr 2025"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dbms.pdf"><img src="./assets/credentials/nptel-dbms.png" width="49%" alt="NPTEL · IIT Kharagpur — Data Base Management System · Certification   /   Sep 2025"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/nptel-dsa.pdf"><img src="./assets/credentials/nptel-dsa.png" width="49%" alt="NPTEL · IIT Kharagpur — Data Structure and Algorithms using Java · Certification   /   Oct 2024"></a>
-  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/credentials/pravaah.png" width="49%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon · Participation   /   2025"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/gallery/astro-vedangam.png" width="32%" alt="Astro Vedangam — Software Development Intern, Sep 2025 – Jan 2026"></a>
+  <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/pravaah.pdf"><img src="./assets/gallery/pravaah.png" width="32%" alt="IIT Bhubaneswar — PRAVAAH ’25 Web Hackathon, 2025"></a>
 </p>
 
 ## Toolkit
