@@ -1,5 +1,5 @@
 <p align="center">
-<a href="#about"><img src="./assets/portfolio/nav-about.svg" width="15.8%" alt="About"></a> <a href="#experience"><img src="./assets/portfolio/nav-experience.svg" width="15.8%" alt="Experience"></a> <a href="#featured-ai-projects"><img src="./assets/portfolio/nav-featured-ai-projects.svg" width="15.8%" alt="Projects"></a> <a href="#skills"><img src="./assets/portfolio/nav-skills.svg" width="15.8%" alt="Skills"></a> <a href="#recognition--credentials"><img src="./assets/portfolio/nav-recognition--credentials.svg" width="15.8%" alt="Credentials"></a> <a href="#contact"><img src="./assets/portfolio/nav-contact.svg" width="15.8%" alt="Contact"></a>
+<a href="#about"><img src="./assets/portfolio/nav-about.svg" width="15.8%" alt="About"></a> <a href="#featured-ai-projects"><img src="./assets/portfolio/nav-featured-ai-projects.svg" width="15.8%" alt="Projects"></a> <a href="#experience"><img src="./assets/portfolio/nav-experience.svg" width="15.8%" alt="Experience"></a> <a href="#skills"><img src="./assets/portfolio/nav-skills.svg" width="15.8%" alt="Skills"></a> <a href="#recognition--credentials"><img src="./assets/portfolio/nav-recognition--credentials.svg" width="15.8%" alt="Credentials"></a> <a href="#contact"><img src="./assets/portfolio/nav-contact.svg" width="15.8%" alt="Contact"></a>
 </p>
 
 <a name="about"></a>
@@ -10,24 +10,10 @@
 <a href="#featured-ai-projects"><img width="18%" src="./assets/portfolio/projects.svg" alt="View projects →"></a> <a href="https://sonu-ray-portfolio.onrender.com/"><img width="18%" src="./assets/portfolio/portfolio.svg" alt="Portfolio ↗"></a> <a href="https://csxnfjkmtcjmrznhhnrv.supabase.co/storage/v1/object/public/portfolio/resume/Sonu_Ray_Resume-79d263.pdf"><img width="18%" src="./assets/portfolio/resume.svg" alt="Résumé ↗"></a> <a href="https://www.linkedin.com/in/sonuray-dev/"><img width="18%" src="./assets/portfolio/linkedin.svg" alt="LinkedIn ↗"></a> <a href="mailto:raysonu0900@gmail.com"><img width="18%" src="./assets/portfolio/email.svg" alt="Email me"></a>
 </p>
 
-<a name="experience"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-experience.svg" width="100%" alt="Professional Journey">
-</p>
-
-<p align="center">
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/job-0.svg" width="100%" alt="DRDO PXE, Chandipur · Software Engineering Intern · Jun – Jul 2026. I built a ground station for live weather data from multiple stations. It decodes TCP and UDP packets and plots readings as balloons ascend. View certificate."></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/job-1.svg" width="100%" alt="Astro Vedangam · Software Development Intern · Sep 2025 – Jan 2026. I built and deployed SmartQuery, a service that turns questions into SQL. It sends the model only the tables and columns needed for each question. View certificate."></a>
-</p>
-
 <a name="featured-ai-projects"></a>
 
 <p align="center">
-<img src="./assets/portfolio/section-featured-ai-projects.svg" width="100%" alt="Selected Work">
+<img src="./assets/portfolio/section-featured-ai-projects.svg" width="100%" alt="Selected projects">
 </p>
 
 <p align="center">
@@ -35,27 +21,41 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/-SmartQuery"><img src="./assets/portfolio/work-1.svg" width="100%" alt="SmartQuery · Natural language to SQL. Selects a schema, generates SQL and checks for unsafe operations. It can repair queries before running them. Python, FastAPI, Llama 3.1, SQL Server"></a>
+<a href="https://github.com/SONURAY0900/-SmartQuery"><img src="./assets/portfolio/work-1.svg" width="100%" alt="SmartQuery · Natural language to SQL. Turns questions into SQL and checks for unsafe operations. It can repair queries before running them. Python, FastAPI, Llama 3.1, SQL Server"></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/SONURAY0900/AlgoMentor"><img src="./assets/portfolio/work-2.svg" width="100%" alt="AlgoMentor · AI coding tutor. Finds bugs and explains how an algorithm works. Compares the time and memory costs of alternatives. Python, Groq, FastAPI, AI agents"></a>
 </p>
 
-<a name="skills"></a>
+<a name="experience"></a>
 
 <p align="center">
-<img src="./assets/portfolio/section-skills.svg" width="100%" alt="Technical Arsenal">
+<img src="./assets/portfolio/section-experience.svg" width="100%" alt="Experience">
 </p>
 
 <p align="center">
-<img src="./assets/portfolio/stack.svg" width="100%" alt="agents — LangGraph, LangChain, RAG, Groq, OCR · backend — Python, FastAPI, Java, Spring Boot, REST · data — PostgreSQL, pgvector, Supabase, SQL Server, Oracle · frontend — React, JavaScript, HTML, CSS · tools — Git, Docker, Apache Tomcat, Render">
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/job-0.svg" width="100%" alt="DRDO PXE, Chandipur · Software Engineering Intern · Jun – Jul 2026. I brought live readings from several weather stations into one dashboard. The dashboard decodes TCP and UDP packets and plots readings as balloons ascend. View certificate."></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/job-1.svg" width="100%" alt="Astro Vedangam · Software Development Intern · Sep 2025 – Jan 2026. I built and deployed SmartQuery, a service that turns questions into SQL. It sends the model only the tables and columns needed for each question. View certificate."></a>
+</p>
+
+<a name="skills"></a>
+
+<p align="center">
+<img src="./assets/portfolio/section-skills.svg" width="100%" alt="Skills &amp; tools">
+</p>
+
+<p align="center">
+<img src="./assets/portfolio/stack.svg" width="100%" alt="AI &amp; retrieval LangGraph · LangChain · Groq RAG · OCR · Backend Python · FastAPI · Java Spring Boot · REST APIs · Databases PostgreSQL · pgvector · Supabase SQL Server · Oracle · Frontend &amp; delivery React · JavaScript · HTML · CSS Git · Docker · Tomcat · Render">
 </p>
 
 <a name="education"></a>
 
 <p align="center">
-<img src="./assets/portfolio/section-education.svg" width="100%" alt="Academic Foundation">
+<img src="./assets/portfolio/section-education.svg" width="100%" alt="Education">
 </p>
 
 <p align="center">
@@ -65,11 +65,11 @@
 <a name="recognition--credentials"></a>
 
 <p align="center">
-<img src="./assets/portfolio/section-recognition--credentials.svg" width="100%" alt="Recognition &amp; Credentials">
+<img src="./assets/portfolio/section-recognition--credentials.svg" width="100%" alt="Certificates &amp; internships">
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/README.md#recognition--credentials"><img src="./assets/gallery/all-selected.png" width="10%" alt="All 8"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/certifications.md"><img src="./assets/gallery/certifications.png" width="23%" alt="Certifications 5"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/internships.md"><img src="./assets/gallery/internships.png" width="20%" alt="Internships 2"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/competitions.md"><img src="./assets/gallery/competitions.png" width="23%" alt="Competitions 1"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/README.md#recognition--credentials"><img src="./assets/portfolio/filter-all-selected.svg" width="10%" alt="All 8"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/certifications.md"><img src="./assets/portfolio/filter-certifications.svg" width="23%" alt="Certifications 5"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/internships.md"><img src="./assets/portfolio/filter-internships.svg" width="20%" alt="Internships 2"></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/gallery/competitions.md"><img src="./assets/portfolio/filter-competitions.svg" width="23%" alt="Competitions 1"></a>
 </p>
 
 <p align="center">
@@ -92,7 +92,7 @@
 <a name="contact"></a>
 
 <p align="center">
-<img src="./assets/portfolio/section-contact.svg" width="100%" alt="Let’s connect">
+<img src="./assets/portfolio/section-contact.svg" width="100%" alt="Get in touch">
 </p>
 
 <p align="center">
