@@ -12,15 +12,15 @@
 
 <p align="center"><a name="featured-ai-projects"></a>
 <img src="./assets/portfolio/section-featured-ai-projects.svg" width="97%" alt="Selected projects"><br>
-<a href="https://github.com/SONURAY0900/cortexa-ai"><img src="./assets/portfolio/work-0.svg" width="97%" alt="Cortexa AI · Research assistant. Searches papers and PDFs and cites the source pages. LangGraph · pgvector — View repository"></a><br>
-<a href="https://github.com/SONURAY0900/-SmartQuery"><img src="./assets/portfolio/work-1.svg" width="97%" alt="SmartQuery · Natural language to SQL. Turns questions into SQL and checks queries before execution. FastAPI · SQL Server — View repository"></a><br>
-<a href="https://github.com/SONURAY0900/AlgoMentor"><img src="./assets/portfolio/work-2.svg" width="97%" alt="AlgoMentor · AI coding tutor. Finds bugs and compares the cost of different algorithms. Python · Groq — View repository"></a>
+<a href="https://github.com/SONURAY0900/cortexa-ai"><img src="./assets/portfolio/timeline-cortexa-57a076a85d.svg" width="97%" alt="Cortexa AI · Research assistant. Searches papers and PDFs and cites the source pages. LangGraph · pgvector — View repository"></a><br>
+<a href="https://github.com/SONURAY0900/-SmartQuery"><img src="./assets/portfolio/timeline-smartquery-2c12f25164.svg" width="97%" alt="SmartQuery · Natural language to SQL. Turns questions into SQL and checks queries before execution. FastAPI · SQL Server — View repository"></a><br>
+<a href="https://github.com/SONURAY0900/AlgoMentor"><img src="./assets/portfolio/timeline-algomentor-b545c5dc65.svg" width="97%" alt="AlgoMentor · AI coding tutor. Finds bugs and compares the cost of different algorithms. Python · Groq — View repository"></a>
 </p>
 
 <p align="center"><a name="experience"></a>
 <img src="./assets/portfolio/section-experience.svg" width="97%" alt="Experience"><br>
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/job-0.svg" width="97%" alt="DRDO PXE · Software Engineering Intern · Jun – Jul 2026. Built a dashboard that decodes live TCP and UDP weather data from multiple stations. View certificate"></a><br>
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/job-1.svg" width="97%" alt="Astro Vedangam · Software Development Intern · Sep 2025 – Jan 2026. Built SmartQuery and reduced prompt size by selecting relevant tables and columns. View certificate"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/timeline-drdo-e50bef82f1.svg" width="97%" alt="DRDO PXE · Software Engineering Intern · Jun – Jul 2026. Built a dashboard that decodes live TCP and UDP weather data from multiple stations. View certificate"></a><br>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/timeline-astro-125f45816e.svg" width="97%" alt="Astro Vedangam · Software Development Intern · Sep 2025 – Jan 2026. Built SmartQuery and reduced prompt size by selecting relevant tables and columns. View certificate"></a>
 </p>
 
 <p align="center"><a name="skills"></a>
@@ -30,8 +30,8 @@
 
 <p align="center"><a name="education"></a>
 <img src="./assets/portfolio/section-education.svg" width="97%" alt="Education"><br>
-<img src="./assets/portfolio/education.svg" width="97%" alt="UNDERGRADUATE · B.Tech · Computer Science and Engineering · CGPA 8.39 · Trident Academy of Technology · BPUT · 2023 – 2027 | HIGHER SECONDARY · Class XII · CBSE · Sri Chaitanya Vidya Niketan School · Visakhapatnam · 2021 – 2023 | SECONDARY · Class X · CBSE · Vikash The Concept School · Sambalpur · 2019 – 2021"><br>
-<a href="https://github.com/SONURAY0900/Constituion-Game"><img src="./assets/portfolio/hackathon.svg" width="97%" alt="Smart India Hackathon 2024 · View the Indian Constitution game"></a>
+<img src="./assets/portfolio/timeline-education-37fc5d7866.svg" width="97%" alt="UNDERGRADUATE · B.Tech · Computer Science and Engineering · CGPA 8.39 · Trident Academy of Technology · BPUT · 2023 – 2027 | HIGHER SECONDARY · Class XII · CBSE · Sri Chaitanya Vidya Niketan School · Visakhapatnam · 2021 – 2023 | SECONDARY · Class X · CBSE · Vikash The Concept School · Sambalpur · 2019 – 2021"><br>
+<a href="https://github.com/SONURAY0900/Constituion-Game"><img src="./assets/portfolio/timeline-hackathon-f3a379440e.svg" width="97%" alt="Smart India Hackathon 2024 · View the Indian Constitution game"></a>
 </p>
 
 <p align="center"><a name="recognition--credentials"></a>
