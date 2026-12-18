@@ -14,14 +14,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - name: Render public activity
-        run: python3 .github/activity.py
-      - name: Update the activity panel
+      - name: Fetch calculator from this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git add assets/portfolio/activity.svg
-          git diff --cached --quiet && exit 0
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Refresh public activity panel"
-          git push
+          mkdir -p .github assets/portfolio
+          curl --fail --silent --show-error --retry 4 --retry-all-errors \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/.github/activity.py?ref=$GITHUB_SHA" -o .github/activity.py
+      - name: Render public activity
+        run: |
+          for delay in 3 10 20; do
+            python3 .github/activity.py && exit 0
+            sleep "$delay"
+          done
+          exit 1
+      - name: Update only the activity panel if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=assets/portfolio/activity.svg
+          endpoint="repos/$GITHUB_REPOSITORY/contents/$file"
+          current=$(gh api "$endpoint" --jq .sha)
+          if [ "$current" != "$(git hash-object "$file")" ]; then
+            gh api --silent --method PUT "$endpoint" -f sha="$current" \
+              -f message="Refresh public activity panel" -f content="$(base64 -w0 "$file")"
+          fi
