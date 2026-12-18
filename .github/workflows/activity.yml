@@ -23,6 +23,8 @@ jobs:
             -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
             "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/.github/activity.py?ref=$GITHUB_SHA" -o .github/activity.py
       - name: Render public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 3 10 20; do
             python3 .github/activity.py && exit 0

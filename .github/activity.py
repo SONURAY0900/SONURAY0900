@@ -1,24 +1,30 @@
 """Render a rolling year of public GitHub activity. No authentication required."""
 import json
-import re
+import subprocess
 from datetime import date, timedelta
 from pathlib import Path
-from urllib.request import Request, urlopen
+
 
 USER = "SONURAY0900"
 OUTPUT = Path(__file__).resolve().parents[1] / "assets/portfolio/activity.svg"
 
 
-def fetch(url):
-    request = Request(url, headers={"User-Agent": "SonuRay-profile-activity"})
-    with urlopen(request, timeout=35) as response:
-        return response.read().decode()
-
-
-def calendar(html):
-    cells = re.findall(r'data-date="([0-9-]+)"[^>]*?id="(contribution-day-component-[0-9-]+)"', html)
-    counts = dict(re.findall(r'for="(contribution-day-component-[0-9-]+)"[^>]*>\s*([0-9,]+|No) contributions? on', html))
-    days = sorted((date.fromisoformat(day), int(counts[key].replace("No", "0").replace(",", ""))) for day, key in cells)[-365:]
+def calendar():
+    query = """
+    query {
+      user(login: "SONURAY0900") {
+        contributionsCollection {
+          contributionCalendar {
+            weeks { contributionDays { date contributionCount } }
+          }
+        }
+      }
+    }
+    """
+    result = json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+query]))
+    weeks = result['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+    days = sorted((date.fromisoformat(d['date']),d['contributionCount'])
+                  for week in weeks for d in week['contributionDays'])[-365:]
     if len(days) != 365 or any((b[0] - a[0]).days != 1 for a,b in zip(days, days[1:])):
         raise ValueError("Incomplete calendar. Keeping the existing card.")
     return days
@@ -79,11 +85,9 @@ def render(days, repos):
 
 
 if __name__ == '__main__':
-    days = calendar(fetch(f'https://github.com/users/{USER}/contributions'))
-    repos = []
-    for page in range(1,101):
-        batch = json.loads(fetch(f'https://api.github.com/users/{USER}/repos?per_page=100&page={page}'))
-        repos.extend(batch)
-        if len(batch)<100:
-            break
-    render(days, repos)
+    days = calendar()
+    stars = subprocess.check_output([
+        'gh', 'api', '--paginate', f'users/{USER}/repos?per_page=100',
+        '--jq', '.[].stargazers_count'
+    ]).splitlines()
+    render(days, [{'stargazers_count': int(n)} for n in stars])
