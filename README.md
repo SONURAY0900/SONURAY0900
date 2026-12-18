@@ -10,62 +10,40 @@
 <a href="#featured-ai-projects"><img width="18%" src="./assets/portfolio/projects.svg" alt="View projects →"></a> <a href="https://sonu-ray-portfolio.onrender.com/"><img width="18%" src="./assets/portfolio/portfolio.svg" alt="Portfolio ↗"></a> <a href="https://csxnfjkmtcjmrznhhnrv.supabase.co/storage/v1/object/public/portfolio/resume/Sonu_Ray_Resume-79d263.pdf"><img width="18%" src="./assets/portfolio/resume.svg" alt="Résumé ↗"></a> <a href="https://www.linkedin.com/in/sonuray-dev/"><img width="18%" src="./assets/portfolio/linkedin.svg" alt="LinkedIn ↗"></a> <a href="mailto:raysonu0900@gmail.com"><img width="18%" src="./assets/portfolio/email.svg" alt="Email me"></a>
 </p>
 
-<a name="featured-ai-projects"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-featured-ai-projects.svg" width="94%" alt="Selected projects">
+<p align="center"><a name="featured-ai-projects"></a>
+<img src="./assets/portfolio/section-featured-ai-projects.svg" width="97%" alt="Selected projects">
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/cortexa-ai"><img src="./assets/portfolio/work-0.svg" width="94%" alt="Cortexa AI · Multi-agent research assistant. Routes questions to papers, websites or uploaded PDFs. Answers cite source pages, even in scanned documents. LangGraph, FastAPI, pgvector, OCR"></a>
+<a href="https://github.com/SONURAY0900/cortexa-ai"><img src="./assets/portfolio/work-0.svg" width="32%" alt="Cortexa AI · Multi-agent research assistant. Routes questions to papers, websites or uploaded PDFs. Answers cite source pages, even in scanned documents. LangGraph, FastAPI, pgvector, OCR"></a> <a href="https://github.com/SONURAY0900/-SmartQuery"><img src="./assets/portfolio/work-1.svg" width="32%" alt="SmartQuery · Natural language to SQL. Turns questions into SQL and checks for unsafe operations. It can repair queries before running them. Python, FastAPI, Llama 3.1, SQL Server"></a> <a href="https://github.com/SONURAY0900/AlgoMentor"><img src="./assets/portfolio/work-2.svg" width="32%" alt="AlgoMentor · AI coding tutor. Finds bugs and explains how an algorithm works. Compares the time and memory costs of alternatives. Python, Groq, FastAPI, AI agents"></a>
+</p>
+
+<p align="center"><a name="experience"></a>
+<img src="./assets/portfolio/section-experience.svg" width="97%" alt="Experience">
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/-SmartQuery"><img src="./assets/portfolio/work-1.svg" width="94%" alt="SmartQuery · Natural language to SQL. Turns questions into SQL and checks for unsafe operations. It can repair queries before running them. Python, FastAPI, Llama 3.1, SQL Server"></a>
+<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/job-0.svg" width="48.5%" alt="DRDO PXE, Chandipur · Software Engineering Intern · Jun – Jul 2026. I brought live readings from several weather stations into one dashboard. The dashboard decodes TCP and UDP packets and plots readings as balloons ascend. View certificate."></a> <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/job-1.svg" width="48.5%" alt="Astro Vedangam · Software Development Intern · Sep 2025 – Jan 2026. I built and deployed SmartQuery, a service that turns questions into SQL. It sends the model only the tables and columns needed for each question. View certificate."></a>
+</p>
+
+<p align="center"><a name="skills"></a>
+<img src="./assets/portfolio/section-skills.svg" width="97%" alt="Skills &amp; tools">
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/AlgoMentor"><img src="./assets/portfolio/work-2.svg" width="94%" alt="AlgoMentor · AI coding tutor. Finds bugs and explains how an algorithm works. Compares the time and memory costs of alternatives. Python, Groq, FastAPI, AI agents"></a>
+<img src="./assets/portfolio/stack.svg" width="97%" alt="Python · LangGraph · LangChain · FastAPI · Java · Spring · PostgreSQL · Supabase · MySQL · Tomcat · Docker · Render · React · JavaScript · HTML5 · CSS3 · Git · GitHub">
 </p>
 
-<a name="experience"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-experience.svg" width="94%" alt="Experience">
-</p>
-
-<p align="center">
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/drdo-pxe.jpeg"><img src="./assets/portfolio/job-0.svg" width="94%" alt="DRDO PXE, Chandipur · Software Engineering Intern · Jun – Jul 2026. I brought live readings from several weather stations into one dashboard. The dashboard decodes TCP and UDP packets and plots readings as balloons ascend. View certificate."></a>
+<p align="center"><a name="education"></a>
+<img src="./assets/portfolio/section-education.svg" width="97%" alt="Education">
 </p>
 
 <p align="center">
-<a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/job-1.svg" width="94%" alt="Astro Vedangam · Software Development Intern · Sep 2025 – Jan 2026. I built and deployed SmartQuery, a service that turns questions into SQL. It sends the model only the tables and columns needed for each question. View certificate."></a>
+<a href="https://github.com/SONURAY0900/Constituion-Game"><img src="./assets/portfolio/education.svg" width="97%" alt="B.Tech CSE, Trident Academy of Technology, BPUT, 2023–2027, CGPA 8.39. View the Smart India Hackathon game."></a>
 </p>
 
-<a name="skills"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-skills.svg" width="94%" alt="Skills &amp; tools">
-</p>
-
-<p align="center">
-<img src="./assets/portfolio/stack.svg" width="94%" alt="Python · LangGraph · LangChain · FastAPI · Java · Spring · PostgreSQL · Supabase · MySQL · Tomcat · Docker · Render · React · JavaScript · HTML5 · CSS3 · Git · GitHub">
-</p>
-
-<a name="education"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-education.svg" width="94%" alt="Education">
-</p>
-
-<p align="center">
-<a href="https://github.com/SONURAY0900/Constituion-Game"><img src="./assets/portfolio/education.svg" width="94%" alt="B.Tech CSE, Trident Academy of Technology, BPUT, 2023–2027, CGPA 8.39. View the Smart India Hackathon game."></a>
-</p>
-
-<a name="recognition--credentials"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-recognition--credentials.svg" width="94%" alt="Certificates &amp; internships">
+<p align="center"><a name="recognition--credentials"></a>
+<img src="./assets/portfolio/section-recognition--credentials.svg" width="97%" alt="Certificates &amp; internships">
 </p>
 
 <p align="center">
@@ -85,24 +63,16 @@
 <a href="https://github.com/SONURAY0900/SONURAY0900/blob/main/certificates/astro-vedangam.pdf"><img src="./assets/portfolio/cert-astro-vedangam.svg" width="24%" alt="Astro Vedangam — Software Development Intern, Sep 2025 – Jan 2026"></a>
 </p>
 
-<a name="contact"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-contact.svg" width="94%" alt="Get in touch">
+<p align="center"><a name="contact"></a>
+<img src="./assets/portfolio/section-contact.svg" width="97%" alt="Get in touch">
 </p>
 
 <p align="center">
-<a href="mailto:raysonu0900@gmail.com"><img src="./assets/portfolio/contact.svg" width="94%" alt="Open to internships and full-time roles in 2027 · raysonu0900@gmail.com · Bhubaneswar, India"></a>
+<a href="mailto:raysonu0900@gmail.com"><img src="./assets/portfolio/contact.svg" width="97%" alt="Open to internships and full-time roles in 2027 · raysonu0900@gmail.com · Bhubaneswar, India"></a>
 </p>
 
-<p align="center">
-<a href="https://sonu-ray-portfolio.onrender.com/"><img width="18%" src="./assets/portfolio/portfolio.svg" alt="Portfolio ↗"></a> <a href="https://csxnfjkmtcjmrznhhnrv.supabase.co/storage/v1/object/public/portfolio/resume/Sonu_Ray_Resume-79d263.pdf"><img width="18%" src="./assets/portfolio/resume.svg" alt="Résumé ↗"></a> <a href="https://www.linkedin.com/in/sonuray-dev/"><img width="18%" src="./assets/portfolio/linkedin.svg" alt="LinkedIn ↗"></a> <a href="https://github.com/SONURAY0900?tab=repositories"><img src="./assets/portfolio/all-repos.svg" width="18%" alt="All repositories"></a>
-</p>
-
-<a name="activity"></a>
-
-<p align="center">
-<img src="./assets/portfolio/section-activity.svg" width="94%" alt="GitHub activity">
+<p align="center"><a name="activity"></a>
+<img src="./assets/portfolio/section-activity.svg" width="97%" alt="GitHub activity">
 </p>
 
 <p align="center">
