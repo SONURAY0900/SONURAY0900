@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" font-family="Segoe UI,Arial,sans-serif">
-<title>Public activity through 25 Dec 2026. 186 contributions, 16 public repositories, 3 stars. Streaks in days: current 3, best 6. Most used languages: Python 37.9%, Java 15.7%, JavaScript 12.7%, HTML 12.6%, TypeScript 12.5%, Other 8.7%</title>
+<title>Public activity through 26 Dec 2026. 186 contributions, 16 public repositories, 3 stars. Streaks in days: current 0, best 6. Most used languages: Python 37.9%, Java 15.7%, JavaScript 12.7%, HTML 12.6%, TypeScript 12.5%, Other 8.7%</title>
 <style>@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes shine{0%,20%{opacity:0;transform:translateX(-12px)}40%{opacity:.4}75%,100%{opacity:0;transform:translateX(205px)}}@media(prefers-reduced-motion:no-preference){.bar{animation:grow 1.4s ease-out both}.shine{animation:shine 5s ease-in-out infinite}}</style>
 <rect x="1" y="1" width="1098" height="308" rx="22" fill="#19191d" stroke="#3b3631"/><path d="M643 22V288" stroke="#4a4239"/>
 <text x="26" y="38" text-anchor="start" fill="#dad2c7" font-weight="500" font-size="20">Contributions</text>
@@ -9,10 +9,9 @@
 <text x="283" y="38" text-anchor="start" fill="#dad2c7" font-weight="500" font-size="20">Stars</text>
 <text x="283" y="80" text-anchor="start" fill="#ffbf57" font-weight="700" font-size="34">3</text>
 <text x="370" y="38" text-anchor="start" fill="#dad2c7" font-weight="500" font-size="20">Streak</text>
-<text x="370" y="80" text-anchor="start" fill="#ffbf57" font-weight="700" font-size="34">3d</text>
+<text x="370" y="80" text-anchor="start" fill="#ffbf57" font-weight="700" font-size="34">0d</text>
 <text x="498" y="38" text-anchor="start" fill="#dad2c7" font-weight="500" font-size="20">Best streak</text>
 <text x="498" y="80" text-anchor="start" fill="#ffbf57" font-weight="700" font-size="34">6d</text>
-<rect x="26.0" y="210" width="9" height="12" rx="2.5" fill="#38363a"><title>2025-12-26 · 0</title></rect>
 <rect x="26.0" y="225" width="9" height="12" rx="2.5" fill="#38363a"><title>2025-12-27 · 0</title></rect>
 <rect x="37.21" y="135" width="9" height="12" rx="2.5" fill="#38363a"><title>2025-12-28 · 0</title></rect>
 <rect x="37.21" y="150" width="9" height="12" rx="2.5" fill="#38363a"><title>2025-12-29 · 0</title></rect>
@@ -389,7 +388,8 @@
 <rect x="608.79" y="180" width="9" height="12" rx="2.5" fill="#ffda80"><title>2026-12-23 · 34</title></rect>
 <rect x="608.79" y="195" width="9" height="12" rx="2.5" fill="#e8a342"><title>2026-12-24 · 7</title></rect>
 <rect x="608.79" y="210" width="9" height="12" rx="2.5" fill="#38363a"><title>2026-12-25 · 0</title></rect>
-<text x="26" y="279" text-anchor="start" fill="#cfc7bb" font-weight="500" font-size="19">Last 365 days  ·  Through 25 Dec 2026</text>
+<rect x="608.79" y="225" width="9" height="12" rx="2.5" fill="#38363a"><title>2026-12-26 · 0</title></rect>
+<text x="26" y="279" text-anchor="start" fill="#cfc7bb" font-weight="500" font-size="19">Last 365 days  ·  Through 26 Dec 2026</text>
 <text x="671" y="40" text-anchor="start" fill="#fff9ec" font-weight="700" font-size="26">Most used languages</text>
 <text x="671" y="78" text-anchor="start" fill="#fff9ec" font-weight="500" font-size="18">Python</text>
 <text x="1072" y="78" text-anchor="end" fill="#ffbd51" font-weight="600" font-size="18">37.9%</text>
